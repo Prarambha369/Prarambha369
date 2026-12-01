@@ -300,7 +300,7 @@ REPORTING BUGS
        This candidate has no known bugs. Performance issues not applicable.
 
 COPYRIGHT
-       © 2026 Prarambha Bashyal. All rights reserved.
+       © 2026 Prarambha Bashyal. Released under the MIT License.
 ```
 
 </div>
