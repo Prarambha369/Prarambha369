@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Reviewing concepts one chapter at a time 📘 · ☀️ Clear Sky · 🌡️ 29.27°C · 📅 BS: 24 Kartik, 2083
+**Current Status:** A disciplined day of preparation 📌 · ☀️ Clear Sky · 🌡️ 24.32°C · 📅 BS: 15 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
