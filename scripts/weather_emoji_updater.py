@@ -1,6 +1,9 @@
 import os
 import re
+import sys
 import random
+
+import nepali_datetime
 import requests
 from datetime import datetime, timedelta, timezone
 
@@ -9,79 +12,20 @@ LOCATION = "Butwal,NP"
 OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY")
 USER_BIRTHDAY_AD = (8, 20)  # August 20
 
-# Bikram Sambat month lengths for 2082–2090
-# Month index: 0=Baishakh ... 11=Chaitra
-NEPALI_CALENDAR_DATA = {
-    2082: [31, 32, 31, 32, 31, 30, 29, 30, 29, 30, 30, 30],
-    2083: [31, 32, 31, 32, 31, 30, 29, 30, 29, 30, 30, 30],
-    2084: [31, 31, 32, 31, 31, 30, 30, 29, 30, 29, 30, 30],
-    2085: [31, 31, 32, 31, 31, 30, 30, 29, 30, 29, 30, 30],
-    2086: [31, 31, 32, 31, 31, 30, 30, 29, 30, 29, 30, 30],
-    2087: [31, 31, 32, 31, 31, 30, 30, 29, 30, 29, 30, 30],
-    2088: [31, 31, 32, 31, 31, 30, 30, 29, 30, 29, 30, 30],
-    2089: [31, 31, 32, 31, 31, 30, 30, 29, 30, 29, 30, 30],
-    2090: [31, 31, 32, 31, 31, 30, 30, 29, 30, 29, 30, 30],
-}
-
 MONTH_NAMES = [
     "Baishakh", "Jestha", "Ashadh", "Shrawan", "Bhadra", "Ashwin",
     "Kartik", "Mangsir", "Poush", "Magh", "Falgun", "Chaitra"
 ]
 
-# Anchor: 2026-04-14 AD = 2083-01-01 BS
-ANCHOR_AD = datetime(2026, 4, 14)
-ANCHOR_BS_YEAR = 2083
-ANCHOR_BS_MONTH = 0
-ANCHOR_BS_DAY = 1
-
 
 def get_nepali_date(ad_date):
-    """Convert AD date to BS date using hardcoded calendar data."""
-    delta_days = (ad_date.date() - ANCHOR_AD.date()).days
-
-    current_year = ANCHOR_BS_YEAR
-    current_month = ANCHOR_BS_MONTH
-    current_day = ANCHOR_BS_DAY
-
-    if delta_days >= 0:
-        for _ in range(delta_days):
-            days_in_current_month = NEPALI_CALENDAR_DATA[current_year][current_month]
-            if current_day < days_in_current_month:
-                current_day += 1
-            else:
-                current_day = 1
-                if current_month < 11:
-                    current_month += 1
-                else:
-                    current_month = 0
-                    current_year += 1
-    else:
-        for _ in range(abs(delta_days)):
-            if current_day > 1:
-                current_day -= 1
-            else:
-                if current_month > 0:
-                    current_month -= 1
-                else:
-                    current_year -= 1
-                    current_month = 11
-                current_day = NEPALI_CALENDAR_DATA[current_year][current_month]
-
-    return current_year, current_month, current_day
+    """Convert an AD date to BS (year, 0-based month, day) using nepali-datetime."""
+    bs = nepali_datetime.date.from_datetime_date(ad_date)
+    return bs.year, bs.month - 1, bs.day
 
 
 def check_nepali_context(ad_date):
-    bs_year, bs_month, bs_day = get_nepali_date(ad_date)
-
-    # Known offset correction so Aug 20, 2026 maps to Bhadra 4 as expected
-    bs_day += 1
-    days_in_month = NEPALI_CALENDAR_DATA[bs_year][bs_month]
-    if bs_day > days_in_month:
-        bs_day = 1
-        bs_month += 1
-        if bs_month > 11:
-            bs_month = 0
-            bs_year += 1
+    bs_year, bs_month, bs_day = get_nepali_date(ad_date.date())
 
     bs_date_str = f"{bs_day} {MONTH_NAMES[bs_month]}, {bs_year}"
 
@@ -372,46 +316,40 @@ def fetch_weather_data():
     context = check_nepali_context(local_now)
 
     if not OPENWEATHER_API_KEY:
-        status = get_status_message(local_hour, context)
-        return {
-            "status_text": f"{status} · 📅 BS: {context['bs_date']}",
-            "is_fallback": True,
-        }
+        sys.exit("❌ OPENWEATHER_API_KEY is not set; refusing to write a partial status.")
 
+    url = "https://api.openweathermap.org/data/2.5/weather"
+    params = {"q": LOCATION, "appid": OPENWEATHER_API_KEY, "units": "metric"}
     try:
-        url = f"http://api.openweathermap.org/data/2.5/weather?q={LOCATION}&appid={OPENWEATHER_API_KEY}&units=metric"
-        response = requests.get(url, timeout=5)
+        response = requests.get(url, params=params, timeout=15)
         response.raise_for_status()
         data = response.json()
-
         weather = data["weather"][0]
         main = data["main"]
         condition_id = weather["id"]
-        cloudiness = data.get("clouds", {}).get("all", 0)
+        temp = main["temp"]
+        description = weather["description"]
+    except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as e:
+        # Don't leak the API key: requests errors include the full URL.
+        msg = str(e).replace(OPENWEATHER_API_KEY, "***")
+        sys.exit(f"❌ Weather API error: {msg}")
 
-        status_msg = get_status_message(local_hour, context)
-        weather_icon = get_weather_emoji(condition_id, cloudiness, local_hour)
+    cloudiness = data.get("clouds", {}).get("all", 0)
+    status_msg = get_status_message(local_hour, context)
+    weather_icon = get_weather_emoji(condition_id, cloudiness, local_hour)
 
-        status_text = (
-            f"{status_msg} · "
-            f"{weather_icon} {weather['description'].title()} · "
-            f"🌡️ {main['temp']}°C · "
-            f"📅 BS: {context['bs_date']}"
-        )
-
-        return {"status_text": status_text, "is_fallback": False}
-
-    except Exception as e:
-        print(f"⚠️ Error: {e}")
-        status = get_status_message(local_hour, context)
-        return {
-            "status_text": f"{status} · ☁️ API Error · 📅 BS: {context['bs_date']}",
-            "is_fallback": True,
-        }
+    status_text = (
+        f"{status_msg} · "
+        f"{weather_icon} {description.title()} · "
+        f"🌡️ {temp}°C · "
+        f"📅 BS: {context['bs_date']}"
+    )
+    print(f"Nepal time: {local_now.isoformat()}")
+    return {"status_text": status_text}
 
 
 def update_readme(data):
-    with open(README_FILE, "r") as f:
+    with open(README_FILE, "r", encoding="utf-8") as f:
         content = f.read()
 
     start_marker = "<!-- WEATHER_START -->"
@@ -428,10 +366,9 @@ def update_readme(data):
     if pattern.search(content):
         new_content = pattern.sub(new_block, content)
     else:
-        print("⚠️ Markers not found!")
-        return False
+        sys.exit("❌ WEATHER_START/WEATHER_END markers not found in README.md")
 
-    with open(README_FILE, "w") as f:
+    with open(README_FILE, "w", encoding="utf-8") as f:
         f.write(new_content)
 
     print(f"✅ README updated: {data['status_text']}")

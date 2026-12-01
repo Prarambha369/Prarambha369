@@ -178,7 +178,7 @@ Filesystem           Depth    Proficiency Level
     
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Prarambha369&theme=dark&hide_border=true&background=0a0a0a&stroke=F59E0B&ring=F59E0B&fire=0891B2&currStreakLabel=F59E0B&sideLabels=8b8b8b&dates=8b8b8b" />
 
-<img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prarambha369&theme=high-contrast&hide_border=true&bg_color=0a0a0a&color=8b8b8b&line=F59E0B&point=0891B2&area=true&area_color=F59E0B" />
+<img width="70%" src="assets/activity-graph.svg" alt="Contribution activity graph (last 31 days)" />
 
 </div>
 
