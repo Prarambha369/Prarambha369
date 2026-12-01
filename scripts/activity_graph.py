@@ -34,14 +34,16 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
 
 
 def fetch_counts(login, token):
-    today = datetime.now(timezone.utc).date()
-    start = today - timedelta(days=DAYS - 1)
+    # Complete UTC days only: the daily cron runs just after midnight UTC,
+    # so including "today" would always end the graph in a near-zero dip.
+    end = datetime.now(timezone.utc).date() - timedelta(days=1)
+    start = end - timedelta(days=DAYS - 1)
     body = json.dumps({
         "query": QUERY,
         "variables": {
             "login": login,
             "from": f"{start.isoformat()}T00:00:00Z",
-            "to": f"{today.isoformat()}T23:59:59Z",
+            "to": f"{end.isoformat()}T23:59:59Z",
         },
     }).encode()
     req = urllib.request.Request(
@@ -73,10 +75,10 @@ def fetch_counts(login, token):
             by_date[date.fromisoformat(day["date"])] = day["contributionCount"]
 
     days = [start + timedelta(days=i) for i in range(DAYS)]
-    missing = [d for d in days if d not in by_date and d != today]
+    missing = [d for d in days if d not in by_date]
     if missing:
         sys.exit(f"Calendar is missing {len(missing)} day(s), e.g. {missing[0]}")
-    return [(d, by_date.get(d, 0)) for d in days]
+    return [(d, by_date[d]) for d in days]
 
 
 def nice_max(value):
