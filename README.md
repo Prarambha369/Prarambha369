@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Study hours in progress 📚 · ☀️ Clear Sky · 🌡️ 24.35°C · 📅 BS: 15 Mangsir, 2083
+**Current Status:** Staying consistent through exam season ⏳ · ☀️ Clear Sky · 🌡️ 22.5°C · 📅 BS: 16 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
