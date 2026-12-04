@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Practice, patience, and persistence today 🧠 · ☁️ Overcast Clouds · 🌡️ 23.58°C · 📅 BS: 17 Mangsir, 2083
+**Current Status:** Reviewing concepts one chapter at a time 📘 · ☀️ Clear Sky · 🌡️ 23.29°C · 📅 BS: 18 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
