@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Reviewing concepts one chapter at a time 📘 · ☀️ Clear Sky · 🌡️ 23.29°C · 📅 BS: 18 Mangsir, 2083
+**Current Status:** Focused learning with a calm mind 🌿 · ☁️ Scattered Clouds · 🌡️ 17.52°C · 📅 BS: 18 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
