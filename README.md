@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** A disciplined day of preparation 📌 · ⛅ Scattered Clouds · 🌡️ 22.57°C · 📅 BS: 20 Mangsir, 2083
+**Current Status:** Study hours in progress 📚 · 🌙 Clear Sky · 🌡️ 15.5°C · 📅 BS: 21 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
