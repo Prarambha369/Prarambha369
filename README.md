@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Preparing notes for upcoming exams 📝 · ☀️ Clear Sky · 🌡️ 22.2°C · 📅 BS: 21 Mangsir, 2083
+**Current Status:** Preparing notes for upcoming exams 📝 · ☀️ Clear Sky · 🌡️ 13.67°C · 📅 BS: 22 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
