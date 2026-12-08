@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Small steps, steady progress 🌱 · ☀️ Clear Sky · 🌡️ 21.58°C · 📅 BS: 22 Mangsir, 2083
+**Current Status:** Reviewing concepts one chapter at a time 📘 · 🌙 Clear Sky · 🌡️ 14.37°C · 📅 BS: 23 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
