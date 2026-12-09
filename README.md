@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Reviewing concepts one chapter at a time 📘 · 🌙 Clear Sky · 🌡️ 14.37°C · 📅 BS: 23 Mangsir, 2083
+**Current Status:** Staying consistent through exam season ⏳ · ☀️ Clear Sky · 🌡️ 21.35°C · 📅 BS: 23 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
