@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Revision time and steady focus ✍️ · 🌤️ Few Clouds · 🌡️ 22.59°C · 📅 BS: 24 Mangsir, 2083
+**Current Status:** Focused learning with a calm mind 🌿 · ☀️ Clear Sky · 🌡️ 15.66°C · 📅 BS: 25 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
