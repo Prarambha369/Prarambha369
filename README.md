@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Study hours in progress 📚 · 🌙 Clear Sky · 🌡️ 17.32°C · 📅 BS: 26 Mangsir, 2083
+**Current Status:** Library mood and calm concentration 📖 · ☁️ Overcast Clouds · 🌡️ 23.09°C · 📅 BS: 26 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
