@@ -288,6 +288,11 @@ PROJECTS
        tiger-bot          → Discord community automation
        butwal-hacks       → Student tech ecosystem platform
 
+MINECRAFT MODS
+       fuse-items         → Fuse any two items into one (Fabric, MC 26.4)
+       realistic-body     → Your body changes with food and injuries
+       chikem-mod         → Ride chickens with special powers
+
 AVAILABILITY
        Open to: Internships, Fellowships, OSS Collaboration, Remote Roles
        Location: Butwal, Nepal (UTC+5:75) - Priority "Remote"
@@ -304,6 +309,16 @@ COPYRIGHT
 ```
 
 </div>
+
+---
+
+## Minecraft mods
+
+| Mod | What it does | Get it |
+|---|---|---|
+| **Fuse Items** | Fuse any two items into one that keeps both abilities | [Modrinth](https://modrinth.com/mod/fuse-items) · [Source](https://github.com/Prarambha369/fuse-items) |
+| **Realistic Body** | Your body changes with what you eat and how you get hurt | [Modrinth](https://modrinth.com/mod/realistic-body) · [Source](https://github.com/Prarambha369/realistic-body) |
+| **Chikem Mod** | Ride chickens with special powers | [Modrinth](https://modrinth.com/mod/chikem-mod) · [Source](https://github.com/Prarambha369/chikemMod) |
 
 ---
 
