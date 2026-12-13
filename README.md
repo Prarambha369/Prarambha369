@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Library mood and calm concentration 📖 · ☁️ Overcast Clouds · 🌡️ 23.09°C · 📅 BS: 26 Mangsir, 2083
+**Current Status:** Focused learning with a calm mind 🌿 · 🌤️ Few Clouds · 🌡️ 16.18°C · 📅 BS: 27 Mangsir, 2083
 
 </div>
 <!-- WEATHER_END -->
