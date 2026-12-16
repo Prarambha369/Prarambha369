@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Revision time and steady focus ✍️ · 🌙 Clear Sky · 🌡️ 13.5°C · 📅 BS: 29 Mangsir, 2083
+**Current Status:** Study hours in progress 📚 · ⛅ Broken Clouds · 🌡️ 18.78°C · 📅 BS: 1 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
