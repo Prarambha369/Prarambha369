@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Practice, patience, and persistence today 🧠 · 🌤️ Few Clouds · 🌡️ 12.25°C · 📅 BS: 2 Poush, 2083
+**Current Status:** Staying consistent through exam season ⏳ · 🌤️ Few Clouds · 🌡️ 19.8°C · 📅 BS: 2 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
