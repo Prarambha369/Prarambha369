@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Preparing notes for upcoming exams 📝 · 🌙 Clear Sky · 🌡️ 13.63°C · 📅 BS: 2 Poush, 2083
+**Current Status:** A disciplined day of preparation 📌 · 🌙 Clear Sky · 🌡️ 12.1°C · 📅 BS: 3 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
