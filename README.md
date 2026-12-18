@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** A disciplined day of preparation 📌 · ⛅ Broken Clouds · 🌡️ 18.07°C · 📅 BS: 3 Poush, 2083
+**Current Status:** Small steps, steady progress 🌱 · ☁️ Few Clouds · 🌡️ 13.65°C · 📅 BS: 3 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
