@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Study hours in progress 📚 · 🌙 Clear Sky · 🌡️ 14.14°C · 📅 BS: 4 Poush, 2083
+**Current Status:** Library mood and calm concentration 📖 · 🌙 Clear Sky · 🌡️ 12.89°C · 📅 BS: 5 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
