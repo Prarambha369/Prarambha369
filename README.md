@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Study hours in progress 📚 · ☀️ Clear Sky · 🌡️ 11.67°C · 📅 BS: 4 Poush, 2083
+**Current Status:** Revision time and steady focus ✍️ · ☀️ Clear Sky · 🌡️ 15.24°C · 📅 BS: 4 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
