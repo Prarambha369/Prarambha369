@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Focused learning with a calm mind 🌿 · ☀️ Clear Sky · 🌡️ 11.91°C · 📅 BS: 5 Poush, 2083
+**Current Status:** A disciplined day of preparation 📌 · 🌤️ Scattered Clouds · 🌡️ 20.59°C · 📅 BS: 5 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
