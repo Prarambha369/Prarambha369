@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Library mood and calm concentration 📖 · 🌤️ Few Clouds · 🌡️ 14.85°C · 📅 BS: 5 Poush, 2083
+**Current Status:** Focused learning with a calm mind 🌿 · 🌙 Clear Sky · 🌡️ 14.33°C · 📅 BS: 5 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
