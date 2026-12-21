@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Small steps, steady progress 🌱 · ☁️ Broken Clouds · 🌡️ 21.96°C · 📅 BS: 6 Poush, 2083
+**Current Status:** Revision time and steady focus ✍️ · ☁️ Scattered Clouds · 🌡️ 15.6°C · 📅 BS: 6 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
