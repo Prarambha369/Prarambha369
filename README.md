@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Small steps, steady progress 🌱 · 🌙 Clear Sky · 🌡️ 13.56°C · 📅 BS: 6 Poush, 2083
+**Current Status:** Library mood and calm concentration 📖 · 🌤️ Scattered Clouds · 🌡️ 12.92°C · 📅 BS: 6 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
