@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Revision time and steady focus ✍️ · ☁️ Scattered Clouds · 🌡️ 15.6°C · 📅 BS: 6 Poush, 2083
+**Current Status:** Revision time and steady focus ✍️ · ☁️ Overcast Clouds · 🌡️ 14.01°C · 📅 BS: 7 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
