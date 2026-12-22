@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Preparing notes for upcoming exams 📝 · ☁️ Overcast Clouds · 🌡️ 16.07°C · 📅 BS: 8 Poush, 2083
+**Current Status:** Study hours in progress 📚 · ☁️ Overcast Clouds · 🌡️ 15.23°C · 📅 BS: 8 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
