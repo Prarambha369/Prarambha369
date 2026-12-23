@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Practice, patience, and persistence today 🧠 · ☁️ Overcast Clouds · 🌡️ 21.2°C · 📅 BS: 8 Poush, 2083
+**Current Status:** A disciplined day of preparation 📌 · ☁️ Overcast Clouds · 🌡️ 17.78°C · 📅 BS: 8 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
