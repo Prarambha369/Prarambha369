@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Practice, patience, and persistence today 🧠 · 🌤️ Few Clouds · 🌡️ 15.12°C · 📅 BS: 9 Poush, 2083
+**Current Status:** Reviewing concepts one chapter at a time 📘 · 🌤️ Few Clouds · 🌡️ 21.26°C · 📅 BS: 9 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
