@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Library mood and calm concentration 📖 · ☁️ Overcast Clouds · 🌡️ 18.16°C · 📅 BS: 12 Poush, 2083
+**Current Status:** Reviewing concepts one chapter at a time 📘 · ☁️ Overcast Clouds · 🌡️ 17.76°C · 📅 BS: 12 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
