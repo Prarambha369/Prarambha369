@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** A disciplined day of preparation 📌 · ☁️ Overcast Clouds · 🌡️ 17.42°C · 📅 BS: 11 Poush, 2083
+**Current Status:** Study hours in progress 📚 · ☁️ Overcast Clouds · 🌡️ 24.11°C · 📅 BS: 11 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
