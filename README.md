@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Staying consistent through exam season ⏳ · ☁️ Overcast Clouds · 🌡️ 19.89°C · 📅 BS: 12 Poush, 2083
+**Current Status:** Revision time and steady focus ✍️ · ☁️ Overcast Clouds · 🌡️ 20.47°C · 📅 BS: 12 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
