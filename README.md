@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Revision time and steady focus ✍️ · ☁️ Overcast Clouds · 🌡️ 20.47°C · 📅 BS: 12 Poush, 2083
+**Current Status:** Study hours in progress 📚 · ☁️ Overcast Clouds · 🌡️ 19.87°C · 📅 BS: 12 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
