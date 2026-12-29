@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** A disciplined day of preparation 📌 · ☁️ Overcast Clouds · 🌡️ 19.1°C · 📅 BS: 14 Poush, 2083
+**Current Status:** Revision time and steady focus ✍️ · ⛅ Broken Clouds · 🌡️ 20.91°C · 📅 BS: 14 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
