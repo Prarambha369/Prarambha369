@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Revision time and steady focus ✍️ · ☀️ Clear Sky · 🌡️ 15.9°C · 📅 BS: 15 Poush, 2083
+**Current Status:** Reviewing concepts one chapter at a time 📘 · ☀️ Clear Sky · 🌡️ 24.11°C · 📅 BS: 15 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
