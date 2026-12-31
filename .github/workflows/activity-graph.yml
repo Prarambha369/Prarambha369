@@ -26,17 +26,20 @@ jobs:
         with:
           python-version: '3.13'
 
+      - name: Install Dependencies
+        run: pip install nepali-datetime==1.0.8.5
+
       - name: Generate SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GRAPH_USER: ${{ github.repository_owner }}
-        run: python scripts/activity_graph.py assets/activity-graph.svg
+        run: python scripts/activity_graph.py assets/activity-graph.svg assets/streak.svg
 
       - name: Commit and Push
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git add assets/activity-graph.svg
+          git add assets/activity-graph.svg assets/streak.svg
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0

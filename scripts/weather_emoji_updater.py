@@ -5,7 +5,7 @@ import random
 
 import nepali_datetime
 import requests
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 README_FILE = "README.md"
 LOCATION = "Butwal,NP"
@@ -15,6 +15,14 @@ USER_BIRTHDAY_AD = (8, 20)  # August 20
 MONTH_NAMES = [
     "Baishakh", "Jestha", "Ashadh", "Shrawan", "Bhadra", "Ashwin",
     "Kartik", "Mangsir", "Poush", "Magh", "Falgun", "Chaitra"
+]
+
+# These follow the moon, so they move every year. Each date was the same in two public
+# sources. Add the next year here; a year that is missing shows no festival.
+FESTIVALS = [
+    (date(2027, 5, 20), date(2027, 5, 20), "Buddha Jayanti 🕯️"),
+    (date(2027, 10, 6), date(2027, 10, 14), "Dashain Vibes 🪁"),  # Fulpati to Kojagrat Purnima
+    (date(2027, 10, 27), date(2027, 10, 31), "Tihar Lights 🪔"),  # Kaag Tihar to Bhai Tika
 ]
 
 
@@ -37,15 +45,11 @@ def check_nepali_context(ad_date):
     if bs_month == 0 and bs_day == 1:
         is_festival = True
         festival_name = "Nepali New Year 🎉"
-    elif bs_month == 5 and 10 <= bs_day <= 15:
-        is_festival = True
-        festival_name = "Dashain Vibes 🪁"
-    elif bs_month == 6 and 12 <= bs_day <= 15:
-        is_festival = True
-        festival_name = "Tihar Lights 🪔"
-    elif bs_month == 0 and bs_day == 18:
-        is_festival = True
-        festival_name = "Buddha Jayanti 🕯️"
+    else:
+        for first, last, name in FESTIVALS:
+            if first <= ad_date.date() <= last:
+                is_festival = True
+                festival_name = name
 
     is_weekend = (ad_date.weekday() == 5)  # Saturday in Nepal
     is_exam_season = (ad_date.month in [11, 12, 1, 4, 5, 6])

@@ -5,24 +5,24 @@
     
 ```zsh
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                                                                            │
+│                                                                             │
 │   $ whoami                                                                  │
-│   > prarambha bashyal · systems architect · ecosystem founder              │
+│   > prarambha bashyal · systems architect · ecosystem founder               │
 │                                                                             │
-│   $ cat /etc/location                                                      │
+│   $ cat /etc/location                                                       │
 │   > butwal, nepal 🇳🇵                                                        │
-│                                                                            │
-│   $ echo $PHILOSOPHY                                                        │
-│   > open source · privacy-first · build in public                          │
 │                                                                             │
-│   $ uptime                                                                 │
+│   $ echo $PHILOSOPHY                                                        │
+│   > open source · privacy-first · build in public                           │
+│                                                                             │
+│   $ uptime                                                                  │
 │   > 4+ years building · no signs of stopping                                │
-│                                                                            │
+│                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
 <a href="https://prarambha.xyz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=F59E0B&center=true&vCenter=true&width=640&lines=I+am+Pebo+CodeZ;I+am+Mister+Bashyal;I+am+Prarambha+Bashyal;;I+am+Wispy+GameZ;I+am+Parom+Boat;Ecosystem+Founder+%40+Butwal+Hacks;Maintainer+%40+GNOME+Nepal;%22Now+I+want+to+change+the+way+it+works.%22" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=F59E0B&center=true&vCenter=true&width=640&lines=I+am+Pebo+CodeZ;I+am+Mister+Bashyal;I+am+Prarambha+Bashyal;I+am+Wispy+GameZ;I+am+Parom+Boat;Ecosystem+Founder+%40+Butwal+Hacks;Maintainer+%40+GNOME+Nepal;%22Now+I+want+to+change+the+way+it+works.%22" alt="Typing SVG" />
 </a>
 
 </div>
@@ -55,6 +55,15 @@
 
 ---
 
+### `./mr-ballu --grow`
+
+<div align="center">
+
+<img src="mr-ballu.svg" width="640" alt="Mr Ballu, a bear that grows with my GitHub contributions">
+
+</div>
+
+---
 
 ### `./about_me.sh` 
 
@@ -63,9 +72,9 @@ NAME="Prarambha Bashyal"
 ALIAS=("Pebo CodeZ" "MisterBashyal")
 
 ROLES=(
-  "Ecosystem Founder        @ Butwal Hacks          [Mar'25-Present]"
-  "Community Maintainer     @ GNOME Nepal           [Aug'24-Present]"
-  "Former Lead              @ Hack Club Butwal      [Apr'25-Sep'25]"
+  "Ecosystem Founder        @ Butwal Hacks          [Chaitra 2081-Present]"
+  "Community Maintainer     @ GNOME Nepal           [Shrawan 2081-Present]"
+  "Former Lead              @ Hack Club Butwal      [Baishakh 2082-Bhadra 2082]"
 )
 
 PRIMARY_STACK=(
@@ -176,7 +185,7 @@ Filesystem           Depth    Proficiency Level
 
 <div align="center">
     
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Prarambha369&theme=dark&hide_border=true&background=0a0a0a&stroke=F59E0B&ring=F59E0B&fire=0891B2&currStreakLabel=F59E0B&sideLabels=8b8b8b&dates=8b8b8b" />
+<img width="49%" src="assets/streak.svg" alt="Total contributions, current streak and longest streak, with Bikram Sambat dates" />
 
 <img width="70%" src="assets/activity-graph.svg" alt="Contribution activity graph (last 31 days)" />
 
@@ -188,17 +197,17 @@ Filesystem           Depth    Proficiency Level
 
 <div align="center">
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Prarambha369&theme=transparent" style="max-width: 100%;" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Prarambha369&theme=transparent" alt="Contributions over the last year" style="max-width: 100%;" />
 
 <br/>
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Prarambha369&theme=transparent" width="49%" />
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Prarambha369&theme=transparent" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Prarambha369&theme=transparent" alt="Top languages by repository" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Prarambha369&theme=transparent" alt="Top languages by commit" width="49%" />
 
 <br/>
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Prarambha369&theme=transparent" width="49%" />
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Prarambha369&theme=transparent&utcOffset=5.75" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Prarambha369&theme=transparent" alt="GitHub stats: stars, commits, pull requests and issues" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Prarambha369&theme=transparent&utcOffset=5.75" alt="Commits per hour of the day" width="49%" />
 
 </div>
 
@@ -224,17 +233,17 @@ Filesystem           Depth    Proficiency Level
 ┌────────────────────────────────────────────────────────────────────┐
 │                                                                    │
 │   $ ssh pebo@butwalhacks.com                                       │
-│   Connecting to prarambha@butwalhacks.com ...                     │
-│   ██████████████████████████████ 100%                             │
+│   Connecting to prarambha@butwalhacks.com ...                      │
+│   ██████████████████████████████ 100%                              │
 │   Connection established. ✓                                        │
 │                                                                    │
 │   OPEN TO:                                                         │
 │   → OSS Collaboration                                              │
-│   → Fellowships                                                   │
-│   → Internships (Full-Stack · Systems Engineering)                │
+│   → Fellowships                                                    │
+│   → Internships (Full-Stack · Systems Engineering)                 │
 │   → Global Sponsorships                                            │
 │                                                                    │
-│   > ready to ship. when do we start?                              │
+│   > ready to ship. when do we start?                               │
 │                                                                    │
 └────────────────────────────────────────────────────────────────────┘
 ```
@@ -295,7 +304,7 @@ MINECRAFT MODS
 
 AVAILABILITY
        Open to: Internships, Fellowships, OSS Collaboration, Remote Roles
-       Location: Butwal, Nepal (UTC+5:75) - Priority "Remote"
+       Location: Butwal, Nepal (UTC+5:45) - Priority "Remote"
 
 
 AUTHOR
@@ -305,10 +314,8 @@ REPORTING BUGS
        This candidate has no known bugs. Performance issues not applicable.
 
 COPYRIGHT
-       © 2026 Prarambha Bashyal. Released under the MIT License.
+       © 2083 BS Prarambha Bashyal. Released under the MIT License.
 ```
-
-</div>
 
 ---
 

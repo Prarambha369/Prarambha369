@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Prarambha369: 4,030 contributions, current streak 10 days, longest streak 58 days">
+<style>text{font-family:'Segoe UI',Ubuntu,sans-serif}g{animation:show .6s both}@keyframes show{from{opacity:0}}@media(prefers-reduced-motion:reduce){g{animation:none}}</style>
+<rect width="495" height="195" rx="4.5" fill="#0a0a0a"/>
+<path d="M165 28V170M330 28V170" stroke="#F59E0B"/>
+<g>
+<text x="82.5" y="80" text-anchor="middle" font-size="28" font-weight="700" fill="#fefefe">4,030</text>
+<text x="82.5" y="116" text-anchor="middle" font-size="14" font-weight="400" fill="#8b8b8b">Total Contributions</text>
+<text x="82.5" y="146" text-anchor="middle" font-size="11.4" font-weight="400" fill="#8b8b8b">Magh 19, 2078 BS - Present</text>
+</g>
+<g style="animation-delay:.2s">
+<circle cx="247.5" cy="71" r="40" fill="none" stroke="#F59E0B" stroke-width="5"/>
+<ellipse cx="247.5" cy="32" rx="13" ry="18" fill="#0a0a0a"/>
+<path d="M249 19C250 26 246 28 243 25C239 29 239 33 239 34A8.5 8.5 0 0 0 256 34C256 28 253 23 249 19ZM248 38A4 4 0 0 1 244 34C244 32 246 31 248 31C250 30 251 29 252 28C253 34 252 38 248 38Z" fill="#0891B2" fill-rule="evenodd"/>
+<text x="247.5" y="81" text-anchor="middle" font-size="28" font-weight="700" fill="#fefefe">10</text>
+<text x="247.5" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#F59E0B">Current Streak</text>
+<text x="247.5" y="166" text-anchor="middle" font-size="12" font-weight="400" fill="#8b8b8b">Poush 7 - Poush 16, 2083</text>
+</g>
+<g style="animation-delay:.4s">
+<text x="412.5" y="80" text-anchor="middle" font-size="28" font-weight="700" fill="#fefefe">58</text>
+<text x="412.5" y="116" text-anchor="middle" font-size="14" font-weight="400" fill="#8b8b8b">Longest Streak</text>
+<text x="412.5" y="146" text-anchor="middle" font-size="8.7" font-weight="400" fill="#8b8b8b">Chaitra 29, 2082 - Jestha 25, 2083</text>
+</g>
+</svg>

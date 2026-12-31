@@ -2,7 +2,7 @@ name: Update Weather Status
 
 on:
   schedule:
-    - cron: '0 * * * *'  # Runs every hour
+    - cron: '20 * * * *'  # Every hour at minute 20; 18:20 UTC is 00:05 in Nepal
   workflow_dispatch:      # Manual trigger
 
 permissions:
