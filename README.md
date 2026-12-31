@@ -30,7 +30,7 @@
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Reviewing concepts one chapter at a time 📘 · ☁️ Overcast Clouds · 🌡️ 14.12°C · 📅 BS: 16 Poush, 2083
+**Current Status:** Reviewing concepts one chapter at a time 📘 · 🌤️ Few Clouds · 🌡️ 21.25°C · 📅 BS: 16 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
