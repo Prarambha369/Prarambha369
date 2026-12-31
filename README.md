@@ -4,7 +4,7 @@
 
 # Hi, I'm Prarambha Bashyal
 
-I run Butwal Hacks, a youth-led nonprofit with free hackathons and workshops for students in Nepal, and I build open source apps.
+I run Butwal Hacks, a youth-led nonprofit with free hackathons and workshops for students in Nepal, and I build apps and tools, many of them open source.
 
 <a href="mailto:prarambha@butwalhacks.com?subject=Sponsor"><img src="assets/sponsor.svg" width="300" alt="Sponsor me" /></a>
 
@@ -21,9 +21,12 @@ This is Mr Ballu. The more I build, the more he grows. [Get your own bear](https
 ### `> what I am building now`
 
 - [**CyberUtsav Lumbini**](https://cyberutsavlumbini.butwalhacks.com): a free three-day student hackathon in Butwal, 15 to 17 January 2027
+- [**ReelEditz**](https://github.com/Prarambha369/reeleditz-brand): a video editor where AI agents cut short reels with you. Coming soon: free for personal use, paid licence for businesses
+- [**EditTube**](https://edittube.tech): YouTube creators approve their editor's cut, then publish it
 - [**Hisab Sathi**](https://github.com/Prarambha369/Hisab-Sathi): an Android app that turns bank SMS into a list of your spending, all on your phone (early preview)
 - [**Sahuji Cashier**](https://github.com/Prarambha369/Sahuji-Cashier): a billing and stock app for small shops
 - [**Battery Safety**](https://github.com/Prarambha369/battery-safety): set laptop battery charge limits from the GNOME top bar
+- [**Mr Ballu**](https://github.com/Butwal-Hacks/mr-ballu): the bear above, free for any GitHub profile
 - **Minecraft mods**: [Fuse Items](https://github.com/Prarambha369/fuse-items), [Realistic Body](https://github.com/Prarambha369/realistic-body) and [Chikem Mod](https://modrinth.com/mod/chikem-mod)
 
 ### `> my roles`
