@@ -72,9 +72,9 @@ NAME="Prarambha Bashyal"
 ALIAS=("Pebo CodeZ" "MisterBashyal")
 
 ROLES=(
-  "Ecosystem Founder        @ Butwal Hacks          [Chaitra 2081-Present]"
-  "Community Maintainer     @ GNOME Nepal           [Shrawan 2081-Present]"
-  "Former Lead              @ Hack Club Butwal      [Baishakh 2082-Bhadra 2082]"
+  "Ecosystem Founder        @ Butwal Hacks          [Mar'25-Present]"
+  "Community Maintainer     @ GNOME Nepal           [Aug'24-Present]"
+  "Former Lead              @ Hack Club Butwal      [Apr'25-Sep'25]"
 )
 
 PRIMARY_STACK=(
