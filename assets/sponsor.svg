@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="68" viewBox="0 0 300 68" role="img" aria-label="Sponsor me">
+<style>.h{transform-box:fill-box;transform-origin:center;animation:beat 1.8s ease-in-out infinite}@keyframes beat{0%,40%,100%{transform:scale(1)}20%{transform:scale(1.16)}}@media(prefers-reduced-motion:reduce){.h{animation:none}}</style>
+<rect width="300" height="68" rx="14" fill="#E11D48"/>
+<path class="h" d="M56 50C42 40 35 34 35 26.500A10.500 10.500 0 0 1 56 22.500A10.500 10.500 0 0 1 77 26.500C77 34 70 40 56 50Z" fill="#fff"/>
+<text x="94" y="43.500" textLength="166" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="29" font-weight="700" fill="#fff">Sponsor me</text>
+</svg>
