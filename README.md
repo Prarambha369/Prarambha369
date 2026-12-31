@@ -8,7 +8,7 @@ I run Butwal Hacks, a youth-led nonprofit with free hackathons and workshops for
 
 <a href="mailto:prarambha@butwalhacks.com?subject=Sponsor"><img src="assets/sponsor.svg" width="300" alt="Sponsor me" /></a>
 
-Your support helps free student hackathons in Butwal and my open source work.
+This supports me and my own projects. To support free student events in Butwal, [sponsor Butwal Hacks](https://www.butwalhacks.com/partners) instead.
 
 [Website](https://prarambha.xyz) · [LinkedIn](https://www.linkedin.com/in/misterbashyal/) · [Email](mailto:prarambha@butwalhacks.com) · [Butwal Hacks](https://www.butwalhacks.com)
 
