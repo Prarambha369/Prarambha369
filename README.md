@@ -52,7 +52,7 @@ C++, Python, TypeScript, Next.js, Kotlin, Java, SQL, Linux, Git, Figma and Blend
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Small steps, steady progress 🌱 · ☁️ Broken Clouds · 🌡️ 16.03°C · 📅 BS: 18 Poush, 2083
+**Current Status:** Study hours in progress 📚 · ☁️ Overcast Clouds · 🌡️ 15.44°C · 📅 BS: 19 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
