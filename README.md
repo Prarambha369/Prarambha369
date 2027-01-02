@@ -52,7 +52,7 @@ C++, Python, TypeScript, Next.js, Kotlin, Java, SQL, Linux, Git, Figma and Blend
 <!-- WEATHER_START -->
 <div align="center">
 
-**Current Status:** Staying consistent through exam season ⏳ · ⛅ Scattered Clouds · 🌡️ 13.84°C · 📅 BS: 18 Poush, 2083
+**Current Status:** Focused learning with a calm mind 🌿 · 🌤️ Scattered Clouds · 🌡️ 21.42°C · 📅 BS: 18 Poush, 2083
 
 </div>
 <!-- WEATHER_END -->
